@@ -6,7 +6,7 @@ package kalkulator_bangun_ruang;
 
 /**
  *
- * @author M. Iswahyudi
+ * @author arrmaan
  */
 public class Kubus {
     private double sisi;
