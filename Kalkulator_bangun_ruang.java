@@ -7,7 +7,7 @@ import java.util.Scanner;
 
 /**
  *
- * @author Rojul Azizi
+ * @author arrmaan
  */
 public class Kalkulator_bangun_ruang {
 
